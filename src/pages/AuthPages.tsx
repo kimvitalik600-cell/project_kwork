@@ -30,6 +30,11 @@ function PasswordInput({ value, onChange, placeholder }: { value: string; onChan
   )
 }
 
+const DEMO_ACCOUNTS = [
+  { label: 'Admin', email: 'admin@rulwear.org', password: 'Admin123!' },
+  { label: 'Demo User', email: 'demo@rulwear.org', password: 'demo123' },
+]
+
 export function LoginPage() {
   const { t } = useI18n()
   const { login } = useAuth()
@@ -52,6 +57,19 @@ export function LoginPage() {
     }, 400)
   }
 
+  const handleDemoLogin = (demoEmail: string, demoPassword: string) => {
+    setEmail(demoEmail)
+    setPassword(demoPassword)
+    setError('')
+    setLoading(true)
+    setTimeout(() => {
+      const result = login(demoEmail, demoPassword)
+      setLoading(false)
+      if (result.success) navigate('/dashboard')
+      else setError(result.error || '')
+    }, 300)
+  }
+
   return (
     <div className="container mx-auto px-4 py-16 flex items-center justify-center min-h-[60vh]">
       <Card className="w-full max-w-md shadow-xl">
@@ -63,6 +81,26 @@ export function LoginPage() {
           <p className="text-sm text-muted-foreground mt-1">{t('auth.loginSubtitle')}</p>
         </CardHeader>
         <CardContent>
+          {/* Быстрый вход — демо-аккаунты */}
+          <div className="mb-5 p-3 bg-muted/40 rounded-xl border border-border/60">
+            <p className="text-xs text-muted-foreground mb-2 font-medium">⚡ Быстрый вход (демо):</p>
+            <div className="flex gap-2">
+              {DEMO_ACCOUNTS.map(acc => (
+                <button
+                  key={acc.email}
+                  type="button"
+                  onClick={() => handleDemoLogin(acc.email, acc.password)}
+                  className="flex-1 text-xs py-1.5 px-2 rounded-lg bg-primary/10 hover:bg-primary/20 text-primary font-medium transition-colors border border-primary/20"
+                >
+                  {acc.label}
+                </button>
+              ))}
+            </div>
+            <p className="text-xs text-muted-foreground mt-2">
+              Admin: <code className="font-mono bg-muted px-1 rounded">admin@rulwear.org</code> / <code className="font-mono bg-muted px-1 rounded">Admin123!</code>
+            </p>
+          </div>
+
           <form onSubmit={handleLogin} className="space-y-4">
             <div>
               <Label>Email</Label>

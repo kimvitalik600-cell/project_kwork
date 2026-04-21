@@ -24,6 +24,26 @@ const AuthContext = createContext<AuthContextType | null>(null)
 const STORAGE_KEY = 'rulwear-auth'
 const USERS_KEY = 'rulwear-users'
 
+// ─── Встроенные демо-аккаунты (всегда доступны, не зависят от localStorage) ───
+const SEED_USERS: Record<string, { password: string; user: AuthUser }> = {
+  'admin@rulwear.org': {
+    password: 'Admin123!',
+    user: {
+      id: 'seed-admin', email: 'admin@rulwear.org', name: 'Admin RULWEAR',
+      role: 'admin', balance: 10000, credits: 500, aiTokens: 200,
+      createdAt: '2026-01-01T00:00:00Z',
+    },
+  },
+  'demo@rulwear.org': {
+    password: 'demo123',
+    user: {
+      id: 'seed-demo', email: 'demo@rulwear.org', name: 'Demo User',
+      role: 'user', balance: 1250, credits: 125, aiTokens: 50,
+      createdAt: '2026-01-01T00:00:00Z',
+    },
+  },
+}
+
 function getStoredUser(): AuthUser | null {
   try {
     const s = localStorage.getItem(STORAGE_KEY)
@@ -34,8 +54,10 @@ function getStoredUser(): AuthUser | null {
 function getUsers(): Record<string, { password: string; user: AuthUser }> {
   try {
     const s = localStorage.getItem(USERS_KEY)
-    return s ? JSON.parse(s) : {}
-  } catch { return {} }
+    // Объединяем localStorage-пользователей со встроенными seed-аккаунтами
+    // localStorage-записи имеют приоритет (чтобы можно было сменить пароль)
+    return { ...SEED_USERS, ...(s ? JSON.parse(s) : {}) }
+  } catch { return { ...SEED_USERS } }
 }
 
 export function AuthProvider({ children }: { children: ReactNode }) {

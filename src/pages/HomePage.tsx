@@ -1,7 +1,10 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useI18n } from '@/i18n/I18nProvider'
 import { useInfoPackage } from '@/hooks/useInfoPackage'
 import { mockObjects, mockBlogPosts, mockDonations, mockComments } from '@/data/mockData'
+import { getObjectImage } from '@/utils/productImages'
+import { startStripeSandboxCheckout } from '@/lib/stripe'
 import { Button } from '@/components/ui/button'
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card'
 import { Badge } from '@/components/ui/badge'
@@ -32,11 +35,13 @@ import {
   Globe,
   TrendingUp,
   CheckCircle2,
+  Loader2,
 } from 'lucide-react'
 
 export function HomePage() {
   const { t, lang } = useI18n()
   const { addItem, hasItem } = useInfoPackage()
+  const [donationLoadingId, setDonationLoadingId] = useState<string | null>(null)
 
   const getText = (obj: Record<string, string>) => obj[lang] || obj.ru || ''
 
@@ -98,6 +103,18 @@ export function HomePage() {
     { value: '24/7', label: t('home.trustAccess') },
     { value: '100%', label: t('home.trustSafe') },
   ]
+
+  const handleSupportDonation = async (donationId: string) => {
+    try {
+      setDonationLoadingId(donationId)
+      await startStripeSandboxCheckout({ donationId })
+    } catch (error) {
+      console.error(error)
+      alert('Stripe sandbox не настроен. Добавьте VITE_STRIPE_TEST_PAYMENT_LINK или VITE_STRIPE_PUBLISHABLE_KEY + VITE_STRIPE_TEST_PRICE_ID в .env')
+    } finally {
+      setDonationLoadingId(null)
+    }
+  }
 
   return (
     <div>
@@ -277,10 +294,12 @@ export function HomePage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             {latestObjects.map(obj => (
               <Card key={obj.id} className="group card-hover overflow-hidden">
-                <div className="aspect-[4/3] bg-gradient-to-br from-muted to-muted/50 relative overflow-hidden">
-                  <div className="absolute inset-0 flex items-center justify-center text-muted-foreground">
-                    <Package className="w-12 h-12 opacity-20" />
-                  </div>
+                <div className="aspect-[4/3] relative overflow-hidden bg-muted">
+                  <img
+                    src={getObjectImage(obj.id, obj.type, obj.categoryId)}
+                    alt={getText(obj.title)}
+                    className="w-full h-full object-cover"
+                  />
                   <div className="absolute top-3 left-3 flex gap-1.5">
                     {statusBadge(obj.status)}
                   </div>
@@ -521,9 +540,13 @@ export function HomePage() {
                         {t('home.deadline')} {new Date(donation.deadline).toLocaleDateString()}
                       </p>
                     )}
-                    <Button className="gap-2">
-                      <Heart className="w-4 h-4" />
-                      {t('donate.support')}
+                    <Button
+                      className="gap-2"
+                      disabled={donationLoadingId === donation.id}
+                      onClick={() => handleSupportDonation(donation.id)}
+                    >
+                      {donationLoadingId === donation.id ? <Loader2 className="w-4 h-4 animate-spin" /> : <Heart className="w-4 h-4" />}
+                      {donationLoadingId === donation.id ? 'Переход...' : t('donate.support')}
                     </Button>
                   </CardContent>
                 </Card>

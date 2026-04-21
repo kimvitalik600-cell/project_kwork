@@ -300,10 +300,8 @@ export function HomePage() {
                     alt={getText(obj.title)}
                     className="w-full h-full object-cover"
                   />
-                  <div className="absolute top-3 left-3 flex gap-1.5">
+                  <div className="absolute top-3 left-3 flex flex-col gap-1.5 max-w-[calc(100%-1.5rem)]">
                     {statusBadge(obj.status)}
-                  </div>
-                  <div className="absolute top-3 right-3">
                     {typeBadge(obj.type)}
                   </div>
                 </div>

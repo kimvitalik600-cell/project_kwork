@@ -101,8 +101,6 @@ export function MyGenerationPage() {
           </Card>
         ))}
       </div>
-
-      {/* Preview modal */}
       {preview && (
         <div className="fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4" onClick={() => setPreview(null)}>
           <div className="relative bg-background rounded-xl overflow-hidden max-w-lg w-full shadow-2xl" onClick={e => e.stopPropagation()}>

@@ -22,7 +22,6 @@ export function DashboardSettingsPage() {
 
   const handleSave = (e: React.FormEvent) => {
     e.preventDefault()
-    // Would update via auth context in a real app
     setSaved(true)
     setTimeout(() => setSaved(false), 2500)
   }
@@ -30,8 +29,6 @@ export function DashboardSettingsPage() {
   return (
     <div className="space-y-6">
       <h1 className="text-2xl font-bold">{t('dashboard.settings')}</h1>
-
-      {/* Profile info */}
       <Card>
         <CardHeader>
           <CardTitle className="text-base flex items-center gap-2">
@@ -60,8 +57,6 @@ export function DashboardSettingsPage() {
           </form>
         </CardContent>
       </Card>
-
-      {/* Account info */}
       <Card>
         <CardHeader>
           <CardTitle className="text-base flex items-center gap-2">
@@ -82,8 +77,6 @@ export function DashboardSettingsPage() {
           </div>
         </CardContent>
       </Card>
-
-      {/* Notifications */}
       <Card>
         <CardHeader>
           <CardTitle className="text-base flex items-center gap-2">

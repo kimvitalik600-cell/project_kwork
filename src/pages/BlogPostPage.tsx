@@ -53,13 +53,10 @@ export function BlogPostPage() {
 
   return (
     <div className="container mx-auto px-4 py-12 max-w-4xl">
-      {/* Back button */}
       <Button variant="ghost" size="sm" onClick={() => navigate(-1)} className="gap-2 text-muted-foreground mb-6">
         <ArrowLeft className="w-4 h-4" />
         {t('common.back')}
       </Button>
-
-      {/* Cover */}
       <div className="aspect-video rounded-xl overflow-hidden mb-8 relative">
         <img src={getBlogImage(post.type)} alt={getText(post.title)} className="w-full h-full object-cover" />
         <div className="absolute top-4 left-4">
@@ -71,8 +68,6 @@ export function BlogPostPage() {
           </div>
         )}
       </div>
-
-      {/* Meta */}
       <div className="flex flex-wrap items-center gap-4 text-sm text-muted-foreground mb-4">
         <span className="flex items-center gap-1.5">
           <Calendar className="w-4 h-4" />{dateStr}
@@ -81,11 +76,7 @@ export function BlogPostPage() {
           <MessageCircle className="w-4 h-4" />{post.commentCount} {t('blog.comments')}
         </span>
       </div>
-
-      {/* Title */}
       <h1 className="text-3xl font-bold mb-4">{getText(post.title)}</h1>
-
-      {/* Tags */}
       {post.tags && post.tags.length > 0 && (
         <div className="flex flex-wrap gap-2 mb-8">
           <Tag className="w-4 h-4 text-muted-foreground" />
@@ -94,8 +85,6 @@ export function BlogPostPage() {
           ))}
         </div>
       )}
-
-      {/* Content */}
       <div className="prose prose-sm dark:prose-invert max-w-none mb-10">
         {displayContent ? (
           <p className="text-base text-muted-foreground leading-relaxed whitespace-pre-line">{displayContent}</p>
@@ -103,8 +92,6 @@ export function BlogPostPage() {
           <p className="text-muted-foreground italic">{t('blog.noContent')}</p>
         )}
       </div>
-
-      {/* Related objects */}
       {relatedObjects.length > 0 && (
         <section>
           <h2 className="text-xl font-semibold mb-4">{t('blog.relatedObjects')}</h2>
@@ -130,8 +117,6 @@ export function BlogPostPage() {
           </div>
         </section>
       )}
-
-      {/* Comments section */}
       <section className="mt-10 mb-6">
         <h2 className="text-xl font-semibold mb-4 flex items-center gap-2">
           <MessageCircle className="w-5 h-5" /> {t('blog.comments')} ({localComments.length})
@@ -169,8 +154,6 @@ export function BlogPostPage() {
           </Button>
         </div>
       </section>
-
-      {/* Navigation */}
       <div className="mt-12 pt-6 border-t flex items-center justify-between">
         <Button variant="outline" onClick={() => navigate(-1)} className="gap-2">
           <ArrowLeft className="w-4 h-4" />{t('common.back')}

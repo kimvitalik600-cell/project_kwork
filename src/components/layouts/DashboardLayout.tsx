@@ -54,7 +54,6 @@ export function DashboardLayout() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      {/* Home button */}
       <div className="mb-4">
         <Link to="/">
           <Button variant="ghost" size="sm" className="gap-2 text-muted-foreground hover:text-foreground">
@@ -65,9 +64,7 @@ export function DashboardLayout() {
       </div>
 
       <div className="flex flex-col lg:flex-row gap-8">
-        {/* Sidebar */}
         <aside className="lg:w-64 shrink-0">
-          {/* User info card */}
           <div className="mb-3 bg-card border rounded-xl p-4 flex items-center gap-3">
             <div className="w-10 h-10 rounded-full bg-gradient-to-br from-primary to-primary/70 flex items-center justify-center text-primary-foreground font-bold text-sm shrink-0">
               {user?.name.charAt(0).toUpperCase()}
@@ -98,8 +95,6 @@ export function DashboardLayout() {
             })}
           </nav>
         </aside>
-
-        {/* Content */}
         <div className="flex-1 min-w-0">
           <Outlet />
         </div>

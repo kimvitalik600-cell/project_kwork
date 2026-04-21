@@ -81,7 +81,6 @@ export function LoginPage() {
           <p className="text-sm text-muted-foreground mt-1">{t('auth.loginSubtitle')}</p>
         </CardHeader>
         <CardContent>
-          {/* Быстрый вход — демо-аккаунты */}
           <div className="mb-5 p-3 bg-muted/40 rounded-xl border border-border/60">
             <p className="text-xs text-muted-foreground mb-2 font-medium">⚡ Быстрый вход (демо):</p>
             <div className="flex gap-2">

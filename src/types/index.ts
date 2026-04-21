@@ -1,4 +1,3 @@
-// === Core domain types for RULWEAR.ORG ===
 
 export type ObjectType = 'material' | 'digital' | 'service' | 'ai_content'
 export type DeliveryType = 'auto' | 'manual'

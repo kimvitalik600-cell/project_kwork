@@ -10,7 +10,6 @@ export function SiteFooter() {
     <footer className="border-t bg-muted/30 mt-auto">
       <div className="container mx-auto px-4 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10">
-          {/* Brand */}
           <div>
             <Link to="/" className="flex items-center gap-2.5 font-bold text-xl mb-4 group">
               <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary to-primary/70 flex items-center justify-center text-primary-foreground text-sm font-black shadow-lg shadow-primary/20">
@@ -36,8 +35,6 @@ export function SiteFooter() {
               </a>
             </div>
           </div>
-
-          {/* Navigation */}
           <div>
             <h4 className="font-semibold mb-4">{t('footer.nav')}</h4>
             <ul className="space-y-2 text-sm">
@@ -49,8 +46,6 @@ export function SiteFooter() {
               <li><Link to="/market" className="text-muted-foreground hover:text-foreground transition-colors">{t('nav.market')}</Link></li>
             </ul>
           </div>
-
-          {/* Info */}
           <div>
             <h4 className="font-semibold mb-4">{t('footer.info')}</h4>
             <ul className="space-y-2 text-sm">
@@ -62,8 +57,6 @@ export function SiteFooter() {
               <li><Link to="/donate" className="text-muted-foreground hover:text-foreground transition-colors">{t('donate.title')}</Link></li>
             </ul>
           </div>
-
-          {/* Legal */}
           <div>
             <h4 className="font-semibold mb-4">{t('footer.legal')}</h4>
             <ul className="space-y-2 text-sm">

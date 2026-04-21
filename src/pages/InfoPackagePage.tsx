@@ -31,7 +31,6 @@ export function InfoPackagePage() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      {/* Breadcrumbs */}
       <nav className="flex items-center gap-1 text-sm text-muted-foreground mb-6">
         <Link to="/" className="hover:text-foreground">{t('nav.home')}</Link>
         <ChevronRight className="w-3 h-3" />
@@ -41,7 +40,6 @@ export function InfoPackagePage() {
       <h1 className="text-3xl font-bold mb-8">{t('infoPackage.title')}</h1>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        {/* Items list */}
         <div className="lg:col-span-2 space-y-4">
           {items.map(item => (
             <Card key={item.objectId} className="overflow-hidden">
@@ -84,8 +82,6 @@ export function InfoPackagePage() {
             </Card>
           ))}
         </div>
-
-        {/* Summary */}
         <div>
           <Card className="sticky top-24">
             <CardContent className="p-6 space-y-4">

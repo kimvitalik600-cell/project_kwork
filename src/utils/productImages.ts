@@ -1,4 +1,3 @@
-// Product & blog card illustrations (inline SVG data URIs)
 
 function toUri(svg: string): string {
   return `data:image/svg+xml;base64,${btoa(unescape(encodeURIComponent(svg)))}`
@@ -15,10 +14,7 @@ function card(bg1: string, bg2: string, bg3: string, icon: string): string {
 <g transform="translate(200,145)">${icon}</g>
 </svg>`)
 }
-
-// Product illustrations by object ID
 export const productImages: Record<string, string> = {
-  // obj-1: Vintage Jacket
   'obj-1': card('#1a1a2e', '#16213e', '#0f3460', `
     <path d="M-30,-55 L-45,-25 L-65,-20 L-55,60 L-20,60 L-20,5 L20,5 L20,60 L55,60 L65,-20 L45,-25 L30,-55 L12,-42 L-12,-42 Z" fill="#c8a97e" opacity="0.9"/>
     <path d="M-12,-42 L-12,60" stroke="#b8956e" stroke-width="1.5" opacity="0.4"/>
@@ -28,8 +24,6 @@ export const productImages: Record<string, string> = {
     <circle cx="0" cy="15" r="3" fill="#a07850" opacity="0.5"/>
     <path d="M-12,-42 C-12,-55 12,-55 12,-42" fill="none" stroke="#c8a97e" stroke-width="3" opacity="0.6"/>
   `),
-
-  // obj-2: Smartwatch
   'obj-2': card('#0f2027', '#203a43', '#2c5364', `
     <rect x="-10" y="-75" width="20" height="20" rx="4" fill="#5ec4d4" opacity="0.7"/>
     <rect x="-10" y="55" width="20" height="20" rx="4" fill="#5ec4d4" opacity="0.7"/>
@@ -42,8 +36,6 @@ export const productImages: Record<string, string> = {
       `<circle cx="${(Math.sin(a*Math.PI/180)*40).toFixed(1)}" cy="${(-Math.cos(a*Math.PI/180)*40).toFixed(1)}" r="${a%90===0?3:1.5}" fill="#5ec4d4" opacity="0.6"/>`
     ).join('')}
   `),
-
-  // obj-3: Fantasy Books (PDF)
   'obj-3': card('#1a0a2e', '#2d1b69', '#44318d', `
     <rect x="-38" y="-5" width="76" height="55" rx="3" fill="#b8a9c9" opacity="0.65" transform="rotate(-8)"/>
     <rect x="-38" y="-12" width="76" height="55" rx="3" fill="#c8b9d9" opacity="0.75" transform="rotate(-3)"/>
@@ -54,8 +46,6 @@ export const productImages: Record<string, string> = {
     <path d="M-50,-40 L-46,-50 L-38,-45 L-42,-35 Z" fill="#ffd700" opacity="0.6"/>
     <path d="M-44,-42" r="2" fill="#ffd700" opacity="0.5"/>
   `),
-
-  // obj-4: YouTube Promo
   'obj-4': card('#1a0000', '#4a0e0e', '#7a1b1b', `
     <circle r="55" fill="white" opacity="0.12"/>
     <circle r="45" fill="white" opacity="0.08"/>
@@ -64,8 +54,6 @@ export const productImages: Record<string, string> = {
     <circle cx="60" cy="-45" r="8" fill="#ff6b6b" opacity="0.5"/>
     <text x="56" y="-41" text-anchor="middle" fill="white" font-size="10" font-family="sans-serif" font-weight="bold" opacity="0.9">1K</text>
   `),
-
-  // obj-5: AI Portraits (10 pcs)
   'obj-5': card('#1a0a20', '#3d1f5c', '#6b3fa0', `
     <circle cy="-22" r="28" fill="white" opacity="0.75"/>
     <ellipse cy="30" rx="38" ry="32" fill="white" opacity="0.65"/>
@@ -75,8 +63,6 @@ export const productImages: Record<string, string> = {
     <path d="M45,-40 L48,-32 L56,-34 L52,-26 L60,-22 L52,-18 L56,-10 L48,-12 L45,-4 L42,-12 L34,-10 L38,-18 L30,-22 L38,-26 L34,-34 L42,-32 Z" fill="#ffd700" opacity="0.75"/>
     <path d="M-50,-35 L-48,-30 L-43,-31 L-45,-26 L-40,-24 L-45,-22 L-43,-17 L-48,-18 L-50,-13 L-52,-18 L-57,-17 L-55,-22 L-60,-24 L-55,-26 L-57,-31 L-52,-30 Z" fill="#ffd700" opacity="0.45"/>
   `),
-
-  // obj-6: Leather Bag
   'obj-6': card('#1c1008', '#3a2a15', '#5c4330', `
     <path d="M-18,-65 C-18,-78 18,-78 18,-65" fill="none" stroke="#d4a76a" stroke-width="5" stroke-linecap="round"/>
     <rect x="-42" y="-45" width="84" height="90" rx="10" fill="#d4a76a" opacity="0.9"/>
@@ -85,8 +71,6 @@ export const productImages: Record<string, string> = {
     <circle cy="5" r="4" fill="#b8905a" opacity="0.4"/>
     <line x1="-42" y1="-15" x2="42" y2="-15" stroke="#b8905a" stroke-width="1" opacity="0.3"/>
   `),
-
-  // obj-7: Steam Key (Game Key)
   'obj-7': card('#0a0a1f', '#151540', '#1e1e5a', `
     <rect x="-55" y="-28" width="110" height="56" rx="22" fill="#4444cc" opacity="0.8"/>
     <rect x="-55" y="-28" width="110" height="56" rx="22" fill="none" stroke="#6666ff" stroke-width="2" opacity="0.5"/>
@@ -98,8 +82,6 @@ export const productImages: Record<string, string> = {
     <circle cx="20" cy="10" r="6" fill="#4488ff" opacity="0.7"/>
     <circle cx="7" cy="0" r="6" fill="#ffcc00" opacity="0.7"/>
   `),
-
-  // obj-8: Instagram Account 10K
   'obj-8': card('#1a0520', '#5c2580', '#833ab4', `
     <rect x="-45" y="-45" width="90" height="90" rx="20" fill="white" opacity="0.15"/>
     <rect x="-40" y="-40" width="80" height="80" rx="18" fill="none" stroke="white" stroke-width="3" opacity="0.8"/>
@@ -108,8 +90,6 @@ export const productImages: Record<string, string> = {
     <circle cx="23" cy="-23" r="5" fill="white" opacity="0.7"/>
     <text x="0" y="65" text-anchor="middle" fill="white" font-size="14" font-family="sans-serif" font-weight="bold" opacity="0.7">10K followers</text>
   `),
-
-  // obj-9: 3D Model Character (Rigged)
   'obj-9': card('#001a1a', '#003333', '#005555', `
     <polygon points="0,-55 55,-20 55,20 0,55 -55,20 -55,-20" fill="none" stroke="#00ccaa" stroke-width="2" opacity="0.6"/>
     <polygon points="0,-45 45,-16 0,14 -45,-16" fill="#00ccaa" opacity="0.15"/>
@@ -122,8 +102,6 @@ export const productImages: Record<string, string> = {
     <line x1="45" y1="15" x2="0" y2="45" stroke="#00ccaa" stroke-width="1.5" opacity="0.3"/>
     <circle cx="0" cy="-2" r="4" fill="#00ccaa" opacity="0.6"/>
   `),
-
-  // obj-10: AI Landscapes (20 images)
   'obj-10': card('#0a1628', '#1a3050', '#2a4a78', `
     <circle cx="45" cy="-45" r="22" fill="#ffd700" opacity="0.7"/>
     <circle cx="45" cy="-45" r="18" fill="#ffee88" opacity="0.5"/>
@@ -133,8 +111,6 @@ export const productImages: Record<string, string> = {
     <polygon points="-30,-30 -35,-18 -25,-18" fill="white" opacity="0.6"/>
     <line x1="-80" y1="55" x2="80" y2="55" stroke="#2a6a4a" stroke-width="2" opacity="0.3"/>
   `),
-
-  // obj-11: Telegram Promo 5000
   'obj-11': card('#0a1a2e', '#0d47a1', '#1565c0', `
     <polygon points="-55,5 55,-45 15,12" fill="white" opacity="0.85"/>
     <polygon points="15,12 55,-45 30,55" fill="white" opacity="0.65"/>
@@ -142,8 +118,6 @@ export const productImages: Record<string, string> = {
     <polygon points="-55,5 15,12 25,55 -10,25" fill="white" opacity="0.15"/>
     <text x="0" y="75" text-anchor="middle" fill="white" font-size="12" font-family="sans-serif" font-weight="bold" opacity="0.5">5000+</text>
   `),
-
-  // obj-12: Sneakers (Lot)
   'obj-12': card('#1a1020', '#2a2040', '#3a3060', `
     <ellipse cx="-5" cy="35" rx="55" ry="8" fill="black" opacity="0.15"/>
     <path d="M-55,15 C-55,-15 -35,-35 -5,-35 C15,-35 35,-30 50,-22 C62,-16 65,0 58,10 L58,22 C58,28 -45,28 -45,28 C-55,28 -60,22 -58,15 Z" fill="white" opacity="0.85"/>
@@ -157,8 +131,6 @@ export const productImages: Record<string, string> = {
     <path d="M0,22 L0,28" stroke="#e0e0e0" stroke-width="2" opacity="0.3"/>
     <path d="M20,22 L20,28" stroke="#e0e0e0" stroke-width="2" opacity="0.3"/>
   `),
-
-  // obj-13: Photoshop Actions
   'obj-13': card('#0a0a2e', '#1a1a5e', '#2d2d8e', `
     <rect x="-32" y="-10" width="50" height="50" rx="4" fill="white" opacity="0.5" transform="rotate(-10)"/>
     <rect x="-22" y="-20" width="50" height="50" rx="4" fill="white" opacity="0.65" transform="rotate(-3)"/>
@@ -170,10 +142,7 @@ export const productImages: Record<string, string> = {
     <path d="M-45,-50 L-44,-46 L-40,-45 L-44,-44 L-45,-40 L-46,-44 L-50,-45 L-46,-46 Z" fill="#ffd700" opacity="0.5"/>
   `),
 }
-
-// Blog post illustrations by type
 export const blogImages: Record<string, string> = {
-  // Unpacking — open box with items
   unpacking: card('#1a2a0a', '#2a4a1a', '#3a6a2a', `
     <rect x="-48" y="-8" width="96" height="65" rx="6" fill="#c8b080" opacity="0.85"/>
     <polygon points="-48,-8 -55,-32 -5,-14 -5,-8" fill="#d4c090" opacity="0.8"/>
@@ -184,8 +153,6 @@ export const blogImages: Record<string, string> = {
     <circle cx="45" cy="-40" r="3" fill="#ffd700" opacity="0.6"/>
     <circle cx="50" cy="-35" r="2" fill="#ffd700" opacity="0.4"/>
   `),
-
-  // News — broadcast screen with signal
   news: card('#0a1a2e', '#1a3050', '#2a4a78', `
     <rect x="-45" y="-38" width="90" height="62" rx="6" fill="white" opacity="0.85"/>
     <rect x="-38" y="-32" width="76" height="45" rx="3" fill="#2a4a78" opacity="0.3"/>
@@ -199,8 +166,6 @@ export const blogImages: Record<string, string> = {
     <circle cx="-50" cy="-45" r="8" fill="#ff4444" opacity="0.7"/>
     <text x="-50" y="-42" text-anchor="middle" fill="white" font-size="7" font-family="sans-serif" font-weight="bold">NEW</text>
   `),
-
-  // Guide — open book with bookmark
   guide: card('#1a0a20', '#2d1b50', '#442d80', `
     <path d="M0,-45 C-22,-40 -55,-35 -60,-12 L-60,45 C-55,22 -22,16 0,10 Z" fill="white" opacity="0.82"/>
     <path d="M0,-45 C22,-40 55,-35 60,-12 L60,45 C55,22 22,16 0,10 Z" fill="white" opacity="0.72"/>
@@ -212,11 +177,8 @@ export const blogImages: Record<string, string> = {
     <polygon points="32,-48 32,-22 37,-28 42,-22 42,-48" fill="#ff6b6b" opacity="0.75"/>
   `),
 }
-
-// Get image for a catalog object — falls back to type-based
 export function getObjectImage(id: string, type: string, _categoryId: string): string {
   if (productImages[id]) return productImages[id]
-  // Fallback by type
   const typeDefaults: Record<string, string> = {
     material: productImages['obj-1'],
     digital: productImages['obj-3'],
@@ -225,13 +187,9 @@ export function getObjectImage(id: string, type: string, _categoryId: string): s
   }
   return typeDefaults[type] || productImages['obj-1']
 }
-
-// Get image for a blog post
 export function getBlogImage(type: string): string {
   return blogImages[type] || blogImages.news
 }
-
-// Improved AI image generator — creates themed SVGs
 export function generateAIImage(prompt: string): string {
   const p = prompt.toLowerCase()
   const seed = prompt.split('').reduce((a, c) => a + c.charCodeAt(0), 0)
@@ -313,8 +271,6 @@ ${[
 <path d="M155,140 Q200,110 245,140" fill="none" stroke="#5a3a2a" stroke-width="8" stroke-linecap="round" opacity="0.6"/>
 </svg>`)
   }
-
-  // Default: abstract geometric art
   const hue = (seed % 360)
   return toUri(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
 <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="hsl(${hue},40%,12%)"/><stop offset="100%" stop-color="hsl(${(hue+60)%360},50%,18%)"/></linearGradient></defs>

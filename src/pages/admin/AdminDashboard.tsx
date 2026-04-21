@@ -39,8 +39,6 @@ export function AdminDashboard() {
           </Card>
         ))}
       </div>
-
-      {/* Recent activity */}
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
         <Card>
           <CardHeader><CardTitle className="text-lg">{t('admin.latestRequests')}</CardTitle></CardHeader>

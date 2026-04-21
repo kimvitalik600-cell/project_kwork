@@ -12,13 +12,10 @@ export function DashboardHome() {
 
   return (
     <div className="space-y-8">
-      {/* Welcome */}
       <div>
         <h1 className="text-2xl font-bold mb-1">{t('dashboard.title')}</h1>
         <p className="text-muted-foreground">Добро пожаловать! Здесь вы можете управлять заявками, инвентарем и генерациями.</p>
       </div>
-
-      {/* Quick stats */}
       <div className="grid grid-cols-2 lg:grid-cols-4 gap-4">
         {[
           { label: 'Баланс', value: '1,250 UAH', icon: Wallet, color: 'text-success' },
@@ -39,8 +36,6 @@ export function DashboardHome() {
           </Card>
         ))}
       </div>
-
-      {/* Quick actions */}
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         <Link to="/dashboard/my-lots">
           <Card className="hover:shadow-md transition-shadow cursor-pointer h-full">
@@ -79,8 +74,6 @@ export function DashboardHome() {
           </Card>
         </Link>
       </div>
-
-      {/* Recent requests */}
       <Card>
         <CardHeader>
           <CardTitle className="text-lg">Последние заявки</CardTitle>
@@ -111,8 +104,6 @@ export function DashboardHome() {
           </div>
         </CardContent>
       </Card>
-
-      {/* Notifications preview */}
       <Card>
         <CardHeader>
           <div className="flex items-center justify-between">

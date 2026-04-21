@@ -114,8 +114,6 @@ export function AILaboratoryPage() {
             ))}
           </div>
         )}
-
-        {/* Image generation */}
         {activeTab === 'image' && (
           <div className="space-y-6">
             <Card><CardContent className="p-6">
@@ -157,8 +155,6 @@ export function AILaboratoryPage() {
             )}
           </div>
         )}
-
-        {/* Text generation */}
         {activeTab === 'text' && (
           <div className="space-y-6">
             <Card><CardContent className="p-6">
@@ -258,8 +254,6 @@ export function AILaboratoryPage() {
             )}
           </CardContent></Card>
         )}
-
-        {/* History preview modal */}
         {historyPreview && (
           <div className="fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4" onClick={() => setHistoryPreview(null)}>
             <div className="bg-background rounded-xl max-w-lg w-full shadow-2xl max-h-[80vh] overflow-auto" onClick={e => e.stopPropagation()}>

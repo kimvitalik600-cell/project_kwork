@@ -3,8 +3,6 @@ import { QueryClient, QueryClientProvider } from '@tanstack/react-query'
 import { PublicLayout } from '@/components/layouts/PublicLayout'
 import { DashboardLayout } from '@/components/layouts/DashboardLayout'
 import { AdminLayout } from '@/components/layouts/AdminLayout'
-
-// Public pages
 import { HomePage } from '@/pages/HomePage'
 import { CatalogPage } from '@/pages/CatalogPage'
 import { ObjectDetailPage } from '@/pages/ObjectDetailPage'
@@ -18,14 +16,10 @@ import { AILaboratoryPage } from '@/pages/AILaboratoryPage'
 import { MarketPage } from '@/pages/MarketPage'
 import { LoginPage, RegisterPage } from '@/pages/AuthPages'
 import { NotFoundPage } from '@/pages/NotFoundPage'
-
-// Static pages
 import { OfferPage } from '@/pages/static/OfferPage'
 import { ContactsPage } from '@/pages/static/ContactsPage'
 import { DonatePage } from '@/pages/static/DonatePage'
 import { StaticPage } from '@/pages/static/StaticPage'
-
-// Dashboard pages
 import { DashboardHome } from '@/pages/dashboard/DashboardHome'
 import { MyLotsPage } from '@/pages/dashboard/MyLotsPage'
 import { DigitalInventoryPage } from '@/pages/dashboard/DigitalInventoryPage'
@@ -40,8 +34,6 @@ import { NotificationsPage } from '@/pages/dashboard/NotificationsPage'
 import { SupportPage } from '@/pages/dashboard/SupportPage'
 import { VerificationPage } from '@/pages/dashboard/VerificationPage'
 import { PremiumPage } from '@/pages/dashboard/PremiumPage'
-
-// Admin pages
 import { AdminDashboard } from '@/pages/admin/AdminDashboard'
 import { AdminPlaceholder } from '@/pages/admin/AdminPlaceholder'
 
@@ -56,7 +48,6 @@ export default function App() {
     <QueryClientProvider client={queryClient}>
       <BrowserRouter>
         <Routes>
-          {/* Public routes */}
           <Route element={<PublicLayout />}>
             <Route index element={<HomePage />} />
             <Route path="catalog" element={<CatalogPage />} />
@@ -71,7 +62,6 @@ export default function App() {
             <Route path="market" element={<MarketPage />} />
             <Route path="login" element={<LoginPage />} />
             <Route path="register" element={<RegisterPage />} />
-            {/* Static pages */}
             <Route path="offer" element={<OfferPage />} />
             <Route path="contacts" element={<ContactsPage />} />
             <Route path="donate" element={<DonatePage />} />
@@ -84,8 +74,6 @@ export default function App() {
             <Route path="support" element={<StaticPage titleKey="static.support.title" contentKey="static.support.content" />} />
             <Route path="*" element={<NotFoundPage />} />
           </Route>
-
-          {/* Dashboard routes */}
           <Route path="dashboard" element={<DashboardLayout />}>
             <Route index element={<DashboardHome />} />
             <Route path="lots" element={<MyLotsPage />} />
@@ -102,8 +90,6 @@ export default function App() {
             <Route path="premium" element={<PremiumPage />} />
             <Route path="settings" element={<DashboardSettingsPage />} />
           </Route>
-
-          {/* Admin routes */}
           <Route path="admin" element={<AdminLayout />}>
             <Route index element={<AdminDashboard />} />
             <Route path="objects" element={<AdminPlaceholder titleKey="admin.manageObjects" />} />

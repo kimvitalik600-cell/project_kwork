@@ -60,7 +60,6 @@ export function ObjectDetailPage() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      {/* Breadcrumbs */}
       <nav className="flex items-center gap-1 text-sm text-muted-foreground mb-6 flex-wrap">
         <Link to="/" className="hover:text-foreground">{t('nav.home')}</Link>
         <ChevronRight className="w-3 h-3" />
@@ -70,16 +69,12 @@ export function ObjectDetailPage() {
       </nav>
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
-        {/* Left — Gallery */}
         <div className="lg:col-span-2 space-y-6">
-          {/* Main image */}
           <Card className="overflow-hidden">
             <div className="aspect-video bg-muted flex items-center justify-center">
               <img src={getObjectImage(object.id, object.type, object.categoryId)} alt={getText(object.title)} className="w-full h-full object-cover" />
             </div>
           </Card>
-
-          {/* Tabs: Description, Unpacking, Documents, History, Comments */}
           <Tabs defaultValue="description">
             <TabsList className="w-full justify-start flex-wrap h-auto gap-1 p-1">
               <TabsTrigger value="description">{t('object.description')}</TabsTrigger>
@@ -214,10 +209,7 @@ export function ObjectDetailPage() {
             </TabsContent>
           </Tabs>
         </div>
-
-        {/* Right — Actions sidebar */}
         <div className="space-y-6">
-          {/* Main info card */}
           <Card>
             <CardHeader className="pb-3">
               <div className="flex items-center gap-2 flex-wrap mb-2">
@@ -230,7 +222,6 @@ export function ObjectDetailPage() {
               <p className="text-xs text-muted-foreground mt-1">ID: {object.id} {object.externalId && `/ ${object.externalId}`}</p>
             </CardHeader>
             <CardContent className="space-y-4">
-              {/* Compensation */}
               <div className="bg-muted/50 rounded-lg p-4">
                 <p className="text-xs text-muted-foreground mb-1">{t('term.compensation')}</p>
                 <p className="text-3xl font-bold text-primary">{object.compensation} {object.currency}</p>
@@ -240,8 +231,6 @@ export function ObjectDetailPage() {
                   </p>
                 )}
               </div>
-
-              {/* Action buttons */}
               <div className="space-y-2">
                 {actionDone && (
                   <div className="flex items-center gap-2 p-3 bg-green-500/10 text-green-600 rounded-lg text-sm">
@@ -282,8 +271,6 @@ export function ObjectDetailPage() {
               </div>
 
               <Separator />
-
-              {/* Quick info */}
               <div className="space-y-2 text-sm">
                 <div className="flex items-center gap-2 text-muted-foreground">
                   <Tag className="w-4 h-4" />
@@ -320,8 +307,6 @@ export function ObjectDetailPage() {
               </div>
             </CardContent>
           </Card>
-
-          {/* Related objects */}
           <Card>
             <CardHeader>
               <CardTitle className="text-sm">{t('object.relatedObjects')}</CardTitle>

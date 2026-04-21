@@ -70,7 +70,6 @@ export function AdminLayout() {
 
   return (
     <div className="min-h-screen flex">
-      {/* Admin Sidebar */}
       <aside className="w-64 border-r bg-sidebar shrink-0 fixed left-0 top-0 bottom-0 overflow-y-auto z-40">
         <div className="p-4 border-b">
           <Link to="/admin" className="flex items-center gap-2 font-bold text-lg">
@@ -120,8 +119,6 @@ export function AdminLayout() {
           </Link>
         </div>
       </aside>
-
-      {/* Main content */}
       <main className="flex-1 ml-64 p-8">
         <Outlet />
       </main>

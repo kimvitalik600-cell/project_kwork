@@ -33,7 +33,6 @@ export function RequestCheckoutPage() {
 
       <div className="grid grid-cols-1 lg:grid-cols-3 gap-8">
         <div className="lg:col-span-2 space-y-6">
-          {/* Contact info */}
           <Card>
             <CardHeader><CardTitle>{t('request.contactInfo')}</CardTitle></CardHeader>
             <CardContent className="space-y-4">
@@ -66,8 +65,6 @@ export function RequestCheckoutPage() {
               </div>
             </CardContent>
           </Card>
-
-          {/* Delivery (only for physical) */}
           {hasPhysical && (
             <Card>
               <CardHeader><CardTitle>{t('request.delivery')}</CardTitle></CardHeader>
@@ -128,8 +125,6 @@ export function RequestCheckoutPage() {
               </CardContent>
             </Card>
           )}
-
-          {/* Payment */}
           <Card>
             <CardHeader><CardTitle>{t('request.paymentMethod')}</CardTitle></CardHeader>
             <CardContent className="space-y-2">
@@ -146,8 +141,6 @@ export function RequestCheckoutPage() {
               ))}
             </CardContent>
           </Card>
-
-          {/* Comment */}
           <Card>
             <CardHeader><CardTitle>{t('request.comment')}</CardTitle></CardHeader>
             <CardContent>
@@ -158,8 +151,6 @@ export function RequestCheckoutPage() {
             </CardContent>
           </Card>
         </div>
-
-        {/* Summary */}
         <div>
           <Card className="sticky top-24">
             <CardContent className="p-6 space-y-4">
@@ -182,8 +173,6 @@ export function RequestCheckoutPage() {
                 <span>{t('infoPackage.total')}</span>
                 <span className="text-primary">{totalCompensation} UAH</span>
               </div>
-
-              {/* Offer consent */}
               <label className="flex items-start gap-2 cursor-pointer">
                 <input
                   type="checkbox"

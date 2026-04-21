@@ -37,7 +37,6 @@ export function CatalogPage() {
         getText(o.title).toLowerCase().includes(q) ||
         getText(o.shortDescription).toLowerCase().includes(q)
       )
-      // When searching, skip category filter so results span all categories
     } else {
       if (selectedCategory) result = result.filter(o => o.categoryId === selectedCategory)
     }
@@ -71,7 +70,6 @@ export function CatalogPage() {
 
   return (
     <div className="container mx-auto px-4 py-8">
-      {/* Breadcrumbs */}
       <nav className="flex items-center gap-1 text-sm text-muted-foreground mb-6">
         <Link to="/" className="hover:text-foreground">{t('nav.home')}</Link>
         <ChevronRight className="w-3 h-3" />
@@ -81,7 +79,6 @@ export function CatalogPage() {
       <h1 className="text-3xl font-bold mb-6">{t('catalog.title')}</h1>
 
       <div className="flex flex-col lg:flex-row gap-8">
-        {/* Filters sidebar */}
         {showFilters && (
           <aside className="lg:w-72 shrink-0 space-y-6">
             <Card>
@@ -95,8 +92,6 @@ export function CatalogPage() {
                     <X className="w-4 h-4" />
                   </Button>
                 </div>
-
-                {/* Search */}
                 <div>
                   <Label className="text-xs mb-1.5 block">{t('common.search')}</Label>
                   <div className="relative">
@@ -109,8 +104,6 @@ export function CatalogPage() {
                     />
                   </div>
                 </div>
-
-                {/* Category */}
                 <div>
                   <Label className="text-xs mb-1.5 block">{t('catalog.category')}</Label>
                   <div className="space-y-1">
@@ -131,8 +124,6 @@ export function CatalogPage() {
                     ))}
                   </div>
                 </div>
-
-                {/* Object type */}
                 <div>
                   <Label className="text-xs mb-1.5 block">{t('catalog.objectType')}</Label>
                   <div className="space-y-1">
@@ -153,8 +144,6 @@ export function CatalogPage() {
                     ))}
                   </div>
                 </div>
-
-                {/* Status */}
                 <div>
                   <Label className="text-xs mb-1.5 block">{t('catalog.status')}</Label>
                   <div className="space-y-1">
@@ -175,8 +164,6 @@ export function CatalogPage() {
                     ))}
                   </div>
                 </div>
-
-                {/* Clear filters */}
                 <Button variant="outline" size="sm" className="w-full" onClick={() => {
                   setSearchQuery(''); setSelectedType(''); setSelectedStatus(''); setSelectedCategory('')
                 }}>
@@ -186,10 +173,7 @@ export function CatalogPage() {
             </Card>
           </aside>
         )}
-
-        {/* Object list */}
         <div className="flex-1">
-          {/* Sort bar */}
           <div className="flex items-center justify-between mb-6">
             <p className="text-sm text-muted-foreground">
               {t('catalog.found')}: <span className="font-medium text-foreground">{filteredObjects.length}</span> {t('catalog.objectsCount')}
@@ -237,8 +221,6 @@ export function CatalogPage() {
               </div>
             </div>
           </div>
-
-          {/* Grid */}
           <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-6">
             {filteredObjects.map(obj => (
               <Card key={obj.id} className="group card-hover overflow-hidden">

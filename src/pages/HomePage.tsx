@@ -118,9 +118,7 @@ export function HomePage() {
 
   return (
     <div>
-      {/* === Hero === */}
       <section className="relative overflow-hidden py-20 lg:py-32">
-        {/* Background */}
         <div className="absolute inset-0 -z-10 grid-pattern">
           <div className="absolute top-[-10%] left-[10%] w-[500px] h-[500px] bg-primary/8 rounded-full blur-[100px] animate-pulse-slow" />
           <div className="absolute bottom-[-10%] right-[10%] w-[400px] h-[400px] bg-info/8 rounded-full blur-[100px] animate-pulse-slow" style={{ animationDelay: '2s' }} />
@@ -129,7 +127,6 @@ export function HomePage() {
 
         <div className="container mx-auto px-4 relative">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            {/* Left: text */}
             <div className="animate-slide-up">
               <div className="inline-flex items-center gap-2 bg-primary/10 text-primary border border-primary/20 rounded-full px-4 py-1.5 text-sm font-medium mb-6">
                 <Globe className="w-4 h-4" />
@@ -155,8 +152,6 @@ export function HomePage() {
                   </Button>
                 </Link>
               </div>
-
-              {/* Trust metrics */}
               <div className="grid grid-cols-4 gap-4">
                 {trustMetrics.map((m, i) => (
                   <div key={i} className="text-center">
@@ -166,8 +161,6 @@ export function HomePage() {
                 ))}
               </div>
             </div>
-
-            {/* Right: service dashboard mockup */}
             <div className="hidden lg:block animate-fade-in">
               <div className="relative">
                 <div className="absolute inset-0 bg-gradient-to-br from-primary/20 to-info/20 rounded-3xl blur-2xl" />
@@ -181,7 +174,6 @@ export function HomePage() {
                     </div>
                   </div>
                   <CardContent className="p-6 space-y-4">
-                    {/* Mock service grid */}
                     <div className="grid grid-cols-2 gap-3">
                       {serviceHighlights.map((s, i) => (
                         <Link key={i} to={s.to} className="flex items-center gap-3 p-3 rounded-xl bg-muted/50 border border-border/50 hover:bg-muted/80 hover:border-primary/30 transition-all cursor-pointer">
@@ -192,7 +184,6 @@ export function HomePage() {
                         </Link>
                       ))}
                     </div>
-                    {/* Mock stats */}
                     <div className="space-y-3 pt-2">
                       <div className="flex items-center justify-between text-sm">
                         <span className="text-muted-foreground">{t('home.trustObjects')}</span>
@@ -205,7 +196,6 @@ export function HomePage() {
                       </div>
                       <Progress value={100} className="h-2" />
                     </div>
-                    {/* Mock recent item */}
                     <div className="flex items-center gap-3 p-3 rounded-xl border bg-card animate-float">
                       <div className="w-10 h-10 rounded-lg bg-primary/10 flex items-center justify-center">
                         <Package className="w-5 h-5 text-primary" />
@@ -223,8 +213,6 @@ export function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* === Key Services === */}
       <section className="relative py-20 bg-muted/30">
         <div className="container mx-auto px-4">
           <div className="text-center mb-14">
@@ -257,8 +245,6 @@ export function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* === How It Works === */}
       <section className="container mx-auto px-4 py-20">
         <div className="text-center mb-14">
           <h2 className="text-3xl lg:text-4xl font-bold mb-3">{t('howItWorks.title')}</h2>
@@ -278,8 +264,6 @@ export function HomePage() {
           ))}
         </div>
       </section>
-
-      {/* === Latest Objects === */}
       <section className="bg-muted/30 py-20">
         <div className="container mx-auto px-4">
           <div className="flex items-center justify-between mb-10">
@@ -344,8 +328,6 @@ export function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* === Popular Categories === */}
       <section className="container mx-auto px-4 py-20">
         <div className="text-center mb-10">
           <h2 className="text-3xl lg:text-4xl font-bold mb-3">{t('home.popularCategories')}</h2>
@@ -365,12 +347,9 @@ export function HomePage() {
           ))}
         </div>
       </section>
-
-      {/* === Latest Unpackings + News side-by-side === */}
       <section className="bg-muted/30 py-20">
         <div className="container mx-auto px-4">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            {/* Unpackings */}
             <div>
               <div className="flex items-center justify-between mb-8">
                 <h2 className="text-2xl font-bold">{t('home.latestUnpackings')}</h2>
@@ -399,8 +378,6 @@ export function HomePage() {
                 ))}
               </div>
             </div>
-
-            {/* News */}
             <div>
               <div className="flex items-center justify-between mb-8">
                 <h2 className="text-2xl font-bold">{t('home.latestNews')}</h2>
@@ -429,8 +406,6 @@ export function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* === AI Laboratory Promo === */}
       <section className="container mx-auto px-4 py-20">
         <Card className="bg-gradient-to-br from-primary/5 via-card to-info/5 border-primary/10 overflow-hidden relative glow-primary">
           <CardContent className="p-8 lg:p-12">
@@ -470,8 +445,6 @@ export function HomePage() {
           </CardContent>
         </Card>
       </section>
-
-      {/* === Comments === */}
       <section className="bg-muted/30 py-20">
         <div className="container mx-auto px-4">
           <div className="text-center mb-10">
@@ -503,8 +476,6 @@ export function HomePage() {
           </div>
         </div>
       </section>
-
-      {/* === Donations === */}
       {activeDonations.length > 0 && (
         <section className="container mx-auto px-4 py-20">
           <div className="text-center mb-10">
@@ -553,8 +524,6 @@ export function HomePage() {
           </div>
         </section>
       )}
-
-      {/* === CTA Banner === */}
       <section className="relative overflow-hidden py-20">
         <div className="absolute inset-0 bg-gradient-to-r from-primary to-primary/80" />
         <div className="absolute inset-0 grid-pattern opacity-20" />

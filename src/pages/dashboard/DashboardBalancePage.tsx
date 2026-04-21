@@ -22,8 +22,6 @@ export function DashboardBalancePage() {
   return (
     <div className="space-y-6">
       <h1 className="text-2xl font-bold">{t('dashboard.balance')}</h1>
-
-      {/* Balance cards */}
       <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
         <Card className="border-primary/20 bg-gradient-to-br from-primary/5 to-primary/10">
           <CardContent className="p-5">
@@ -53,8 +51,6 @@ export function DashboardBalancePage() {
           </CardContent>
         </Card>
       </div>
-
-      {/* Actions */}
       <div className="flex flex-wrap gap-3">
         <Button className="gap-2">
           <Plus className="w-4 h-4" />{t('dashboard.topUp')}
@@ -63,8 +59,6 @@ export function DashboardBalancePage() {
           <CreditCard className="w-4 h-4" />{t('dashboard.paymentMethods')}
         </Button>
       </div>
-
-      {/* Transaction history */}
       <Card>
         <CardHeader>
           <CardTitle className="text-base">{t('dashboard.transactionHistory')}</CardTitle>

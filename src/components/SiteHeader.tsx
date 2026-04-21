@@ -67,7 +67,6 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 glass">
       <div className="container mx-auto flex h-16 items-center justify-between px-4">
-        {/* Logo */}
         <Link to="/" className="flex items-center gap-2.5 font-bold text-xl group shrink-0">
           <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-primary to-primary/70 flex items-center justify-center text-primary-foreground text-sm font-black shadow-lg shadow-primary/20 group-hover:scale-105 transition-transform">
             R
@@ -77,8 +76,6 @@ export function SiteHeader() {
             <span className="text-[10px] text-muted-foreground font-medium tracking-widest">.ORG</span>
           </div>
         </Link>
-
-        {/* Desktop Nav */}
         <nav className="hidden xl:flex items-center gap-0.5 overflow-hidden">
           {navLinks.map(link => (
             <Link
@@ -94,15 +91,10 @@ export function SiteHeader() {
             </Link>
           ))}
         </nav>
-
-        {/* Right section */}
         <div className="flex items-center gap-1.5 shrink-0">
-          {/* Theme toggle */}
           <Button variant="ghost" size="icon" onClick={toggleTheme} className="w-8 h-8">
             {theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
           </Button>
-
-          {/* Language selector */}
           <div className="relative">
             <Button variant="ghost" size="sm" onClick={() => { setLangOpen(!langOpen); setUserOpen(false) }} className="gap-1 px-2 h-8">
               <Globe className="w-4 h-4" />
@@ -120,8 +112,6 @@ export function SiteHeader() {
               </div>
             )}
           </div>
-
-          {/* Info Package */}
           <Link to="/info-package">
             <Button variant="ghost" size="sm" className="relative gap-1 px-2 h-8">
               <Package className="w-4 h-4" />
@@ -133,8 +123,6 @@ export function SiteHeader() {
               )}
             </Button>
           </Link>
-
-          {/* Account / User */}
           {isAuthenticated && user ? (
             <div className="relative">
               <button onClick={() => { setUserOpen(!userOpen); setLangOpen(false) }}
@@ -177,15 +165,11 @@ export function SiteHeader() {
               </Link>
             </div>
           )}
-
-          {/* Mobile menu toggle */}
           <Button variant="ghost" size="icon" className="xl:hidden w-8 h-8" onClick={() => setMobileOpen(!mobileOpen)}>
             {mobileOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
           </Button>
         </div>
       </div>
-
-      {/* Mobile nav */}
       {mobileOpen && (
         <div className="xl:hidden border-t bg-card">
           <nav className="container mx-auto px-4 py-4 flex flex-col gap-1">

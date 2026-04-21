@@ -37,7 +37,6 @@ export function MarketPage() {
   return (
     <div className="container mx-auto px-4 py-12">
       <div className="max-w-5xl mx-auto">
-        {/* Header */}
         <div className="flex items-center gap-3 mb-2">
           <div className="w-12 h-12 rounded-2xl bg-gradient-to-br from-primary to-primary/60 flex items-center justify-center">
             <Store className="w-6 h-6 text-primary-foreground" />
@@ -47,8 +46,6 @@ export function MarketPage() {
             <p className="text-muted-foreground">{t('market.desc')}</p>
           </div>
         </div>
-
-        {/* Stats */}
         <div className="grid grid-cols-3 gap-4 my-8">
           {[
             { icon: ShoppingBag, value: '0', label: t('market.activeListings') },
@@ -66,8 +63,6 @@ export function MarketPage() {
             </Card>
           ))}
         </div>
-
-        {/* Feature cards */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
           {features.map((item, i) => (
             <Card
@@ -94,8 +89,6 @@ export function MarketPage() {
             </Card>
           ))}
         </div>
-
-        {/* CTA */}
         <Card className="bg-gradient-to-r from-primary/5 to-accent/10 border-primary/20">
           <CardContent className="p-8 text-center">
             <h3 className="text-xl font-bold mb-2">{t('market.ctaTitle')}</h3>

@@ -5,7 +5,6 @@ export type TranslationRecord = Record<Lang, string>
 export type Translations = Record<string, TranslationRecord>
 
 export const translations: Translations = {
-  // === Navigation ===
   'nav.home': { ru: 'Главная', uk: 'Головна', en: 'Home', pl: 'Strona główna' },
   'nav.catalog': { ru: 'Каталог', uk: 'Каталог', en: 'Catalog', pl: 'Katalog' },
   'nav.blog': { ru: 'Блог', uk: 'Блог', en: 'Blog', pl: 'Blog' },
@@ -21,8 +20,6 @@ export const translations: Translations = {
   'nav.dashboard': { ru: 'Личный кабинет', uk: 'Особистий кабінет', en: 'Dashboard', pl: 'Panel' },
   'nav.logout': { ru: 'Выйти', uk: 'Вийти', en: 'Sign out', pl: 'Wyloguj się' },
   'nav.infoPackage': { ru: 'Инфо-пакет', uk: 'Інфо-пакет', en: 'Info Package', pl: 'Pakiet informacyjny' },
-
-  // === Hero ===
   'hero.title': {
     ru: 'Информационный портал активов и цифровых ресурсов',
     uk: 'Інформаційний портал активів та цифрових ресурсів',
@@ -38,8 +35,6 @@ export const translations: Translations = {
   'hero.catalog': { ru: 'Перейти в каталог', uk: 'Перейти до каталогу', en: 'Browse catalog', pl: 'Przejdź do katalogu' },
   'hero.unpackings': { ru: 'Изучить распаковки', uk: 'Вивчити розпаковки', en: 'Explore unpackings', pl: 'Przeglądaj rozpakowania' },
   'hero.aiAccess': { ru: 'Получить доступ к AI Laboratory', uk: 'Отримати доступ до AI Laboratory', en: 'Access AI Laboratory', pl: 'Dostęp do AI Laboratory' },
-
-  // === Common Portal Terminology ===
   'term.object': { ru: 'Объект', uk: "Об'єкт", en: 'Object', pl: 'Obiekt' },
   'term.lot': { ru: 'Лот', uk: 'Лот', en: 'Lot', pl: 'Lot' },
   'term.infoPackage': { ru: 'Инфо-пакет', uk: 'Інфо-пакет', en: 'Info Package', pl: 'Pakiet informacyjny' },
@@ -59,22 +54,16 @@ export const translations: Translations = {
   'term.submitRequest': { ru: 'Оформить заявку', uk: 'Оформити заявку', en: 'Submit request', pl: 'Złóż wniosek' },
   'term.getAccess': { ru: 'Получить доступ', uk: 'Отримати доступ', en: 'Get access', pl: 'Uzyskaj dostęp' },
   'term.materialize': { ru: 'Материализовать через AI', uk: 'Матеріалізувати через AI', en: 'Materialize via AI', pl: 'Materializuj przez AI' },
-
-  // === Object statuses ===
   'status.available': { ru: 'Доступно к распределению', uk: 'Доступно до розподілу', en: 'Available for distribution', pl: 'Dostępne do dystrybucji' },
   'status.reserved': { ru: 'Зарезервировано', uk: 'Зарезервовано', en: 'Reserved', pl: 'Zarezerwowane' },
   'status.distributed': { ru: 'Распределено', uk: 'Розподілено', en: 'Distributed', pl: 'Rozdystrybuowane' },
   'status.extracted': { ru: 'Извлечено из короба', uk: 'Вилучено з коробу', en: 'Extracted from box', pl: 'Wydobyte z kartonu' },
   'status.verified': { ru: 'Проверено', uk: 'Перевірено', en: 'Verified', pl: 'Zweryfikowane' },
-
-  // === Object types ===
   'type.material': { ru: 'Материальный', uk: 'Матеріальний', en: 'Material', pl: 'Materialny' },
   'type.digital': { ru: 'Цифровой', uk: 'Цифровий', en: 'Digital', pl: 'Cyfrowy' },
   'type.service': { ru: 'Услуга', uk: 'Послуга', en: 'Service', pl: 'Usługa' },
   'type.aiContent': { ru: 'AI-контент', uk: 'AI-контент', en: 'AI Content', pl: 'Treść AI' },
   'type.ai_content': { ru: 'AI-контент', uk: 'AI-контент', en: 'AI Content', pl: 'Treść AI' },
-
-  // === Catalog ===
   'catalog.title': { ru: 'Каталог объектов', uk: "Каталог об'єктів", en: 'Object catalog', pl: 'Katalog obiektów' },
   'catalog.filters': { ru: 'Фильтры', uk: 'Фільтри', en: 'Filters', pl: 'Filtry' },
   'catalog.sort': { ru: 'Сортировка', uk: 'Сортування', en: 'Sort', pl: 'Sortuj' },
@@ -85,16 +74,12 @@ export const translations: Translations = {
   'catalog.viewProtocol': { ru: 'Посмотреть протокол', uk: 'Переглянути протокол', en: 'View protocol', pl: 'Zobacz protokół' },
   'catalog.hasUnpacking': { ru: 'Есть распаковка', uk: 'Є розпаковка', en: 'Has unpacking', pl: 'Ma rozpakowanie' },
   'catalog.hasPdf': { ru: 'Есть PDF-протокол', uk: 'Є PDF-протокол', en: 'Has PDF protocol', pl: 'Ma protokół PDF' },
-
-  // === Info Package ===
   'infoPackage.title': { ru: 'Инфо-пакет', uk: 'Інфо-пакет', en: 'Info Package', pl: 'Pakiet informacyjny' },
   'infoPackage.empty': { ru: 'Ваш инфо-пакет пуст', uk: 'Ваш інфо-пакет порожній', en: 'Your info package is empty', pl: 'Twój pakiet jest pusty' },
   'infoPackage.total': { ru: 'Общая сумма компенсации', uk: 'Загальна сума компенсації', en: 'Total compensation', pl: 'Łączna kwota rekompensaty' },
   'infoPackage.submitRequest': { ru: 'Сформировать заявку', uk: 'Сформувати заявку', en: 'Submit request', pl: 'Złóż wniosek' },
   'infoPackage.clear': { ru: 'Очистить инфо-пакет', uk: 'Очистити інфо-пакет', en: 'Clear info package', pl: 'Wyczyść pakiet' },
   'infoPackage.continueBrowsing': { ru: 'Продолжить изучение каталога', uk: 'Продовжити вивчення каталогу', en: 'Continue browsing', pl: 'Kontynuuj przeglądanie' },
-
-  // === Request / Checkout ===
   'request.title': { ru: 'Оформление заявки', uk: 'Оформлення заявки', en: 'Request checkout', pl: 'Składanie wniosku' },
   'request.email': { ru: 'Email', uk: 'Email', en: 'Email', pl: 'Email' },
   'request.telegram': { ru: 'Telegram', uk: 'Telegram', en: 'Telegram', pl: 'Telegram' },
@@ -110,8 +95,6 @@ export const translations: Translations = {
     en: 'By clicking, you confirm the order of an information service according to the Offer',
     pl: 'Klikając, potwierdzasz zamówienie usługi informacyjnej zgodnie z Ofertą',
   },
-
-  // === Dashboard ===
   'dashboard.title': { ru: 'Личный кабинет', uk: 'Особистий кабінет', en: 'Dashboard', pl: 'Panel' },
   'dashboard.myLots': { ru: 'Мои лоты', uk: 'Мої лоти', en: 'My lots', pl: 'Moje loty' },
   'dashboard.myRequests': { ru: 'Мои заявки', uk: 'Мої заявки', en: 'My requests', pl: 'Moje wnioski' },
@@ -126,8 +109,6 @@ export const translations: Translations = {
   'dashboard.myAds': { ru: 'Мои объявления', uk: 'Мої оголошення', en: 'My listings', pl: 'Moje ogłoszenia' },
   'dashboard.verification': { ru: 'Верификация', uk: 'Верифікація', en: 'Verification', pl: 'Weryfikacja' },
   'dashboard.premium': { ru: 'Premium', uk: 'Premium', en: 'Premium', pl: 'Premium' },
-
-  // === Dashboard balance/settings ===
   'dashboard.mainBalance': { ru: 'Основной баланс', uk: 'Основний баланс', en: 'Main balance', pl: 'Saldo główne' },
   'dashboard.credits': { ru: 'Кредиты', uk: 'Кредити', en: 'Credits', pl: 'Kredyty' },
   'dashboard.creditsUnit': { ru: 'кр.', uk: 'кр.', en: 'cr.', pl: 'kr.' },
@@ -142,8 +123,6 @@ export const translations: Translations = {
   'settings.emailHint': { ru: 'Email нельзя изменить', uk: 'Email не можна змінити', en: 'Email cannot be changed', pl: 'Nie można zmienić emaila' },
   'settings.saved': { ru: 'Сохранено', uk: 'Збережено', en: 'Saved', pl: 'Zapisano' },
   'settings.memberSince': { ru: 'Зарегистрирован', uk: 'Зареєстрований', en: 'Member since', pl: 'Członek od' },
-
-  // === Admin ===
   'admin.title': { ru: 'Панель администратора', uk: 'Панель адміністратора', en: 'Admin Panel', pl: 'Panel administratora' },
   'admin.dashboard': { ru: 'Дашборд', uk: 'Дашборд', en: 'Dashboard', pl: 'Dashboard' },
   'admin.objects': { ru: 'Объекты', uk: "Об'єкти", en: 'Objects', pl: 'Obiekty' },
@@ -166,8 +145,6 @@ export const translations: Translations = {
   'admin.security': { ru: 'Безопасность', uk: 'Безпека', en: 'Security', pl: 'Bezpieczeństwo' },
   'admin.settings': { ru: 'Настройки', uk: 'Налаштування', en: 'Settings', pl: 'Ustawienia' },
   'admin.inventory': { ru: 'Инвентаризация', uk: 'Інвентаризація', en: 'Inventory', pl: 'Inwentaryzacja' },
-
-  // === Common ===
   'common.search': { ru: 'Поиск', uk: 'Пошук', en: 'Search', pl: 'Szukaj' },
   'common.loading': { ru: 'Загрузка...', uk: 'Завантаження...', en: 'Loading...', pl: 'Ładowanie...' },
   'common.save': { ru: 'Сохранить', uk: 'Зберегти', en: 'Save', pl: 'Zapisz' },
@@ -182,22 +159,16 @@ export const translations: Translations = {
   'common.close': { ru: 'Закрыть', uk: 'Закрити', en: 'Close', pl: 'Zamknij' },
   'common.comingSoon': { ru: 'Скоро', uk: 'Незабаром', en: 'Coming soon', pl: 'Wkrótce' },
   'common.sectionInDevelopment': { ru: 'Раздел находится в разработке', uk: 'Розділ знаходиться в розробці', en: 'This section is under development', pl: 'Ta sekcja jest w trakcie opracowywania' },
-
-  // === Donations ===
   'donate.title': { ru: 'Поддержать проект', uk: 'Підтримати проєкт', en: 'Support the project', pl: 'Wesprzyj projekt' },
   'donate.support': { ru: 'Поддержать', uk: 'Підтримати', en: 'Support', pl: 'Wesprzyj' },
   'donate.collected': { ru: 'Собрано', uk: 'Зібрано', en: 'Collected', pl: 'Zebrano' },
   'donate.goal': { ru: 'Цель', uk: 'Ціль', en: 'Goal', pl: 'Cel' },
-
-  // === How it works ===
   'howItWorks.title': { ru: 'Как это работает', uk: 'Як це працює', en: 'How it works', pl: 'Jak to działa' },
   'howItWorks.step1': { ru: 'Выбираете объект', uk: "Обираєте об'єкт", en: 'Choose an object', pl: 'Wybierz obiekt' },
   'howItWorks.step2': { ru: 'Формируете инфо-пакет', uk: 'Формуєте інфо-пакет', en: 'Form an info package', pl: 'Tworzysz pakiet' },
   'howItWorks.step3': { ru: 'Отправляете заявку', uk: 'Надсилаєте заявку', en: 'Submit a request', pl: 'Wysyłasz wniosek' },
   'howItWorks.step4': { ru: 'Оплачиваете компенсацию', uk: 'Оплачуєте компенсацію', en: 'Pay compensation', pl: 'Płacisz rekompensatę' },
   'howItWorks.step5': { ru: 'Получаете доступ к объекту', uk: "Отримуєте доступ до об'єкта", en: 'Get access to the object', pl: 'Uzyskujesz dostęp' },
-
-  // === Popular categories ===
   'categories.material': { ru: 'Материальные активы', uk: 'Матеріальні активи', en: 'Material assets', pl: 'Aktywa materialne' },
   'categories.digitalBooks': { ru: 'Цифровые книги', uk: 'Цифрові книги', en: 'Digital books', pl: 'Książki cyfrowe' },
   'categories.keys': { ru: 'Ключи / Промокоды', uk: 'Ключі / Промокоди', en: 'Keys / Promo codes', pl: 'Klucze / Kody promo' },
@@ -206,8 +177,6 @@ export const translations: Translations = {
   'categories.3dModels': { ru: '3D-модели', uk: '3D-моделі', en: '3D Models', pl: 'Modele 3D' },
   'categories.aiArts': { ru: 'AI-арты', uk: 'AI-арти', en: 'AI Arts', pl: 'Grafiki AI' },
   'categories.userContent': { ru: 'Пользовательский контент', uk: 'Користувацький контент', en: 'User content', pl: 'Treści użytkowników' },
-
-  // === Footer ===
   'footer.rights': { ru: '© RULWEAR.ORG — Все права защищены', uk: '© RULWEAR.ORG — Усі права захищено', en: '© RULWEAR.ORG — All rights reserved', pl: '© RULWEAR.ORG — Wszystkie prawa zastrzeżone' },
   'footer.offer': { ru: 'Публичная оферта', uk: 'Публічна оферта', en: 'Public offer', pl: 'Oferta publiczna' },
   'footer.privacy': { ru: 'Политика конфиденциальности', uk: 'Політика конфіденційності', en: 'Privacy policy', pl: 'Polityka prywatności' },
@@ -220,8 +189,6 @@ export const translations: Translations = {
   'footer.legal': { ru: 'Юридическое', uk: 'Юридичне', en: 'Legal', pl: 'Prawne' },
   'footer.desc': { ru: 'Информационный веб-портал, каталог активов и сервис информационных услуг', uk: 'Інформаційний веб-портал, каталог активів та сервіс інформаційних послуг', en: 'Information web portal, asset catalog and information services', pl: 'Informacyjny portal internetowy, katalog aktywów i usługi informacyjne' },
   'footer.kved': { ru: 'КВЭД 63.12 / 63.99 — Информационные услуги', uk: 'КВЕД 63.12 / 63.99 — Інформаційні послуги', en: 'NACE 63.12 / 63.99 — Information services', pl: 'PKD 63.12 / 63.99 — Usługi informacyjne' },
-
-  // === Home page sections ===
   'home.latestObjects': { ru: 'Последние добавленные объекты', uk: "Останні додані об'єкти", en: 'Recently added objects', pl: 'Ostatnio dodane obiekty' },
   'home.allObjects': { ru: 'Все объекты', uk: "Усі об'єкти", en: 'All objects', pl: 'Wszystkie obiekty' },
   'home.latestUnpackings': { ru: 'Последние распаковки', uk: 'Останні розпаковки', en: 'Latest unpackings', pl: 'Najnowsze rozpakowania' },
@@ -267,8 +234,6 @@ export const translations: Translations = {
   'home.ctaTitle': { ru: 'Начните работу с порталом', uk: 'Почніть роботу з порталом', en: 'Get started with the portal', pl: 'Zacznij korzystać z portalu' },
   'home.ctaSubtitle': { ru: 'Зарегистрируйтесь, чтобы получить доступ ко всем возможностям — каталог, AI, маркет и личный кабинет', uk: 'Зареєструйтесь, щоб отримати доступ до всіх можливостей — каталог, AI, маркет та особистий кабінет', en: 'Register to access all features — catalog, AI, market and personal dashboard', pl: 'Zarejestruj się, aby uzyskać dostęp do wszystkich funkcji — katalog, AI, rynek i panel osobisty' },
   'hero.loginRegister': { ru: 'Войти / Регистрация', uk: 'Увійти / Реєстрація', en: 'Sign in / Sign up', pl: 'Zaloguj / Rejestracja' },
-
-  // === Blog / News ===
   'blog.title': { ru: 'Блог', uk: 'Блог', en: 'Blog', pl: 'Blog' },
   'blog.readMore': { ru: 'Читать далее', uk: 'Читати далі', en: 'Read more', pl: 'Czytaj dalej' },
   'blog.typeUnpacking': { ru: 'Распаковка', uk: 'Розпаковка', en: 'Unpacking', pl: 'Rozpakowywanie' },
@@ -281,8 +246,6 @@ export const translations: Translations = {
   'blog.allPosts': { ru: 'Все публикации', uk: 'Всі публікації', en: 'All posts', pl: 'Wszystkie wpisy' },
   'news.title': { ru: 'Новости', uk: 'Новини', en: 'News', pl: 'Aktualności' },
   'unpackings.title': { ru: 'Архив распаковок', uk: 'Архів розпаковок', en: 'Unpackings archive', pl: 'Archiwum rozpakowań' },
-
-  // === AI Laboratory ===
   'ai.title': { ru: 'AI Laboratory', uk: 'AI Laboratory', en: 'AI Laboratory', pl: 'AI Laboratory' },
   'ai.desc': { ru: 'Создавайте уникальный контент с помощью передовых AI-моделей. Генерируйте изображения, тексты, улучшайте качество и создавайте вариации.', uk: 'Створюйте унікальний контент за допомогою передових AI-моделей. Генеруйте зображення, тексти, покращуйте якість і створюйте варіації.', en: 'Create unique content with advanced AI models. Generate images, texts, enhance quality and create variations.', pl: 'Twórz unikalne treści za pomocą zaawansowanych modeli AI. Generuj obrazy, teksty, poprawiaj jakość i twórz wariacje.' },
   'ai.imageGen': { ru: 'Генерация изображений', uk: 'Генерація зображень', en: 'Image generation', pl: 'Generowanie obrazów' },
@@ -318,8 +281,6 @@ export const translations: Translations = {
   'ai.dragOrClick': { ru: 'Перетащите файл или нажмите для загрузки', uk: 'Перетягніть файл або натисніть для завантаження', en: 'Drag a file or click to upload', pl: 'Przeciągnij plik lub kliknij, aby przesłać' },
   'ai.uploadImage': { ru: 'Загрузить изображение', uk: 'Завантажити зображення', en: 'Upload image', pl: 'Prześlij obraz' },
   'ai.noHistory': { ru: 'История генераций пуста', uk: 'Історія генерацій порожня', en: 'No generation history', pl: 'Brak historii generacji' },
-
-  // === Auth ===
   'auth.password': { ru: 'Пароль', uk: 'Пароль', en: 'Password', pl: 'Hasło' },
   'auth.confirmPassword': { ru: 'Подтверждение пароля', uk: 'Підтвердження пароля', en: 'Confirm password', pl: 'Potwierdź hasło' },
   'auth.name': { ru: 'Имя', uk: "Ім'я", en: 'Name', pl: 'Imię' },
@@ -339,12 +300,8 @@ export const translations: Translations = {
   'auth.userNotFound': { ru: 'Пользователь не найден или неверный пароль', uk: 'Користувача не знайдено або невірний пароль', en: 'User not found or incorrect password', pl: 'Użytkownik nie znaleziony lub nieprawidłowe hasło' },
   'auth.emailTaken': { ru: 'Этот email уже используется', uk: 'Цей email вже використовується', en: 'This email is already in use', pl: 'Ten email jest już używany' },
   'auth.loginRequired': { ru: 'Для просмотра этой страницы необходимо войти в аккаунт', uk: 'Для перегляду цієї сторінки необхідно увійти в акаунт', en: 'You must be logged in to view this page', pl: 'Musisz być zalogowany, aby wyświetlić tę stronę' },
-
-  // === Market ===
   'market.title': { ru: 'Маркет (P2P)', uk: 'Маркет (P2P)', en: 'Market (P2P)', pl: 'Market (P2P)' },
   'market.desc': { ru: 'Публикация доступна только пользователям с выданными правами.', uk: 'Публікація доступна лише користувачам з наданими правами.', en: 'Publishing is available only to users with granted rights.', pl: 'Publikacja dostępna tylko dla użytkowników z nadanymi prawami.' },
-
-  // === Catalog extra ===
   'catalog.resetFilters': { ru: 'Сбросить фильтры', uk: 'Скинути фільтри', en: 'Reset filters', pl: 'Resetuj filtry' },
   'catalog.found': { ru: 'Найдено', uk: 'Знайдено', en: 'Found', pl: 'Znaleziono' },
   'catalog.objectsCount': { ru: 'объектов', uk: "об'єктів", en: 'objects', pl: 'obiektów' },
@@ -354,8 +311,6 @@ export const translations: Translations = {
   'catalog.sortByComments': { ru: 'По комментариям', uk: 'За коментарями', en: 'By comments', pl: 'Wg komentarzy' },
   'catalog.details': { ru: 'Подробнее', uk: 'Детальніше', en: 'Details', pl: 'Szczegóły' },
   'catalog.noResults': { ru: 'Объекты не найдены. Попробуйте изменить фильтры.', uk: "Об'єкти не знайдено. Спробуйте змінити фільтри.", en: 'No objects found. Try changing filters.', pl: 'Nie znaleziono obiektów. Spróbuj zmienić filtry.' },
-
-  // === Object detail ===
   'object.notFound': { ru: 'Объект не найден', uk: "Об'єкт не знайдено", en: 'Object not found', pl: 'Obiekt nie znaleziony' },
   'object.notFoundDesc': { ru: 'Указанный объект не существует или был удален', uk: "Зазначений об'єкт не існує або був видалений", en: 'The specified object does not exist or has been removed', pl: 'Podany obiekt nie istnieje lub został usunięty' },
   'object.backToCatalog': { ru: 'Вернуться в каталог', uk: 'Повернутися до каталогу', en: 'Back to catalog', pl: 'Powrót do katalogu' },
@@ -396,8 +351,6 @@ export const translations: Translations = {
   'object.viewsCount': { ru: 'просмотров', uk: 'переглядів', en: 'views', pl: 'wyświetleń' },
   'object.commentsCount': { ru: 'комментариев', uk: 'коментарів', en: 'comments', pl: 'komentarzy' },
   'object.relatedObjects': { ru: 'Связанные объекты', uk: "Пов'язані об'єкти", en: 'Related objects', pl: 'Powiązane obiekty' },
-
-  // === Request / Checkout extra ===
   'request.contactInfo': { ru: 'Контактные данные', uk: 'Контактні дані', en: 'Contact information', pl: 'Dane kontaktowe' },
   'request.preferredContact': { ru: 'Предпочтительный способ связи', uk: 'Бажаний спосіб зв\'язку', en: 'Preferred contact method', pl: 'Preferowana metoda kontaktu' },
   'request.delivery': { ru: 'Доставка', uk: 'Доставка', en: 'Delivery', pl: 'Dostawa' },
@@ -418,11 +371,7 @@ export const translations: Translations = {
   'request.offer': { ru: 'Оферта', uk: 'Оферта', en: 'Offer', pl: 'Oferta' },
   'request.viber': { ru: 'Viber', uk: 'Viber', en: 'Viber', pl: 'Viber' },
   'request.cityPlaceholder': { ru: 'Город', uk: 'Місто', en: 'City', pl: 'Miasto' },
-
-  // === Info package extra ===
   'infoPackage.itemCount': { ru: 'Количество объектов', uk: "Кількість об'єктів", en: 'Number of objects', pl: 'Liczba obiektów' },
-
-  // === Static pages ===
   'static.about.title': { ru: 'О портале', uk: 'Про портал', en: 'About the portal', pl: 'O portalu' },
   'static.about.content': { ru: 'RULWEAR.ORG — информационный портал каталогизации, распределения и сопровождения активов (материальных и цифровых). Портал оказывает информационные услуги по КВЭД 63.12 / 63.99. Мы не являемся интернет-магазином, а предоставляем сервис по организации доступа к активам, их описанию, логистике и доставке.', uk: 'RULWEAR.ORG — інформаційний портал каталогізації, розподілу та супроводу активів (матеріальних і цифрових). Портал надає інформаційні послуги за КВЕД 63.12 / 63.99.', en: 'RULWEAR.ORG is an information portal for cataloging, distributing and managing assets (material and digital). The portal provides information services under NACE 63.12 / 63.99.', pl: 'RULWEAR.ORG to portal informacyjny katalogowania, dystrybucji i zarządzania aktywami (materialnymi i cyfrowymi). Portal świadczy usługi informacyjne wg PKD 63.12 / 63.99.' },
   'static.terms.title': { ru: 'Условия использования', uk: 'Умови використання', en: 'Terms of use', pl: 'Warunki użytkowania' },
@@ -437,8 +386,6 @@ export const translations: Translations = {
   'static.payments.content': { ru: 'Принимаемые методы оплаты: Betatransfer (карта), внутренний баланс / Credits, криптовалюта (BTC, USDT), ручное подтверждение. Все платежи проходят с формулировкой «Оплата информационных услуг».', uk: 'Прийняті методи оплати: Betatransfer (карта), внутрішній баланс / Credits, криптовалюта (BTC, USDT), ручне підтвердження. Усі платежі проводяться з формулюванням «Оплата інформаційних послуг».', en: 'Accepted payment methods: Betatransfer (card), internal balance / Credits, cryptocurrency (BTC, USDT), manual confirmation. All payments are processed as «Payment for information services».', pl: 'Akceptowane metody płatności: Betatransfer (karta), saldo wewnętrzne / Credits, kryptowaluta (BTC, USDT), potwierdzenie ręczne. Wszystkie płatności realizowane jako «Opłata za usługi informacyjne».' },
   'static.support.title': { ru: 'Поддержка', uk: 'Підтримка', en: 'Support', pl: 'Wsparcie' },
   'static.support.content': { ru: 'Если у вас возникли вопросы, обращайтесь через Telegram, Viber или по email. Среднее время ответа — до 24 часов в рабочие дни.', uk: 'Якщо у вас виникли питання, звертайтесь через Telegram, Viber або на email. Середній час відповіді — до 24 годин у робочі дні.', en: 'If you have questions, contact us via Telegram, Viber or email. Average response time is up to 24 hours on business days.', pl: 'Jeśli masz pytania, skontaktuj się przez Telegram, Viber lub email. Średni czas odpowiedzi — do 24 godzin w dni robocze.' },
-
-  // === Admin section titles ===
   'admin.manageObjects': { ru: 'Управление объектами', uk: "Управління об'єктами", en: 'Manage objects', pl: 'Zarządzanie obiektami' },
   'admin.manageLots': { ru: 'Управление лотами', uk: 'Управління лотами', en: 'Manage lots', pl: 'Zarządzanie lotami' },
   'admin.invoices': { ru: 'Инвойсы', uk: 'Інвойси', en: 'Invoices', pl: 'Faktury' },
@@ -453,8 +400,6 @@ export const translations: Translations = {
   'admin.warehouse': { ru: 'Складской учёт', uk: 'Складський облік', en: 'Warehouse management', pl: 'Zarządzanie magazynem' },
   'admin.portalSettings': { ru: 'Настройки портала', uk: 'Налаштування порталу', en: 'Portal settings', pl: 'Ustawienia portalu' },
   'admin.systemLogs': { ru: 'Логи системы', uk: 'Логи системи', en: 'System logs', pl: 'Logi systemowe' },
-
-  // === Market features ===
   'market.p2pDesc': { ru: 'Пользователи могут публиковать объявления', uk: 'Користувачі можуть публікувати оголошення', en: 'Users can publish listings', pl: 'Użytkownicy mogą publikować ogłoszenia' },
   'market.moderation': { ru: 'Модерация', uk: 'Модерація', en: 'Moderation', pl: 'Moderacja' },
   'market.moderationDesc': { ru: 'Все объявления проходят проверку', uk: 'Усі оголошення проходять перевірку', en: 'All listings are reviewed', pl: 'Wszystkie ogłoszenia są weryfikowane' },
@@ -472,44 +417,30 @@ export const translations: Translations = {
   'market.ctaTitle': { ru: 'Хотите публиковать объявления?', uk: 'Хочете публікувати оголошення?', en: 'Want to publish listings?', pl: 'Chcesz publikować ogłoszenia?' },
   'market.ctaDesc': { ru: 'Получите права на публикацию через администрацию портала и начните размещать свои предложения.', uk: 'Отримайте права на публікацію через адміністрацію порталу та починайте розміщувати пропозиції.', en: 'Get publishing rights from portal administration and start posting your offers.', pl: 'Uzyskaj prawa publikacji od administracji portalu i zacznij publikować oferty.' },
   'market.ctaButton': { ru: 'Запросить доступ', uk: 'Запросити доступ', en: 'Request access', pl: 'Poproś o dostęp' },
-
-  // === 404 page ===
   'notFound.title': { ru: 'Страница не найдена', uk: 'Сторінку не знайдено', en: 'Page not found', pl: 'Strona nie znaleziona' },
   'notFound.back': { ru: 'Вернуться на главную', uk: 'Повернутися на головну', en: 'Back to home', pl: 'Wróć na stronę główną' },
-
-  // === Contacts page ===
   'contacts.title': { ru: 'Контакты', uk: 'Контакти', en: 'Contacts', pl: 'Kontakty' },
   'contacts.reachUs': { ru: 'Связь с нами', uk: "Зв'язок з нами", en: 'Contact us', pl: 'Skontaktuj się' },
   'contacts.workHours': { ru: 'Режим работы', uk: 'Режим роботи', en: 'Working hours', pl: 'Godziny pracy' },
   'contacts.supportHours': { ru: 'Поддержка: Пн–Пт, 10:00–18:00 (UTC+2)', uk: 'Підтримка: Пн–Пт, 10:00–18:00 (UTC+2)', en: 'Support: Mon–Fri, 10:00–18:00 (UTC+2)', pl: 'Wsparcie: Pon–Pt, 10:00–18:00 (UTC+2)' },
   'contacts.requestHours': { ru: 'Обработка заявок: в рабочее время', uk: 'Обробка заявок: у робочий час', en: 'Request processing: business hours', pl: 'Przetwarzanie wniosków: w godzinach pracy' },
   'contacts.digitalAuto': { ru: 'Выдача цифровых активов: автоматически 24/7', uk: 'Видача цифрових активів: автоматично 24/7', en: 'Digital asset delivery: automatic 24/7', pl: 'Wydanie aktywów cyfrowych: automatycznie 24/7' },
-
-  // === Donate page ===
   'donate.finished': { ru: 'Завершён', uk: 'Завершено', en: 'Finished', pl: 'Zakończone' },
   'donate.collected.prefix': { ru: 'Собрано', uk: 'Зібрано', en: 'Collected', pl: 'Zebrano' },
   'donate.goal.prefix': { ru: 'Цель', uk: 'Ціль', en: 'Goal', pl: 'Cel' },
   'donate.amount': { ru: 'Сумма', uk: 'Сума', en: 'Amount', pl: 'Kwota' },
-
-  // === Offer page ===
   'offer.title': { ru: 'Публичная оферта', uk: 'Публічна оферта', en: 'Public offer', pl: 'Oferta publiczna' },
   'offer.heading': { ru: 'ПУБЛИЧНЫЙ ДОГОВОР (ОФЕРТА)', uk: 'ПУБЛІЧНИЙ ДОГОВІР (ОФЕРТА)', en: 'PUBLIC AGREEMENT (OFFER)', pl: 'UMOWA PUBLICZNA (OFERTA)' },
-
-  // === Admin layout sections ===
   'admin.sectionMain': { ru: 'Основное', uk: 'Основне', en: 'Main', pl: 'Główne' },
   'admin.sectionOps': { ru: 'Операции', uk: 'Операції', en: 'Operations', pl: 'Operacje' },
   'admin.sectionContent': { ru: 'Контент', uk: 'Контент', en: 'Content', pl: 'Treść' },
   'admin.sectionServices': { ru: 'Сервисы', uk: 'Сервіси', en: 'Services', pl: 'Usługi' },
   'admin.sectionSystem': { ru: 'Система', uk: 'Система', en: 'System', pl: 'System' },
   'admin.backToPortal': { ru: '← Вернуться на портал', uk: '← Повернутися на портал', en: '← Back to portal', pl: '← Wróć do portalu' },
-
-  // === Dashboard pages ===
   'dashboard.tokensAvailable': { ru: 'токенов', uk: 'токенів', en: 'tokens', pl: 'tokenów' },
   'dashboard.totalGenerations': { ru: 'Всего генераций', uk: 'Усього генерацій', en: 'Total generations', pl: 'Łączna liczba generacji' },
   'dashboard.allDigitalAssets': { ru: 'Все ваши полученные цифровые активы', uk: 'Усі ваші отримані цифрові активи', en: 'All your received digital assets', pl: 'Wszystkie Twoje otrzymane aktywa cyfrowe' },
   'dashboard.instructions': { ru: 'Инструкция', uk: 'Інструкція', en: 'Instructions', pl: 'Instrukcja' },
-
-  // === Admin dashboard ===
   'admin.newRequests': { ru: 'Новые заявки', uk: 'Нові заявки', en: 'New requests', pl: 'Nowe wnioski' },
   'admin.unpaidInvoices': { ru: 'Неоплаченные инвойсы', uk: 'Неоплачені інвойси', en: 'Unpaid invoices', pl: 'Niezapłacone faktury' },
   'admin.activeReserves': { ru: 'Активные резервы', uk: 'Активні резерви', en: 'Active reserves', pl: 'Aktywne rezerwy' },
@@ -524,8 +455,6 @@ export const translations: Translations = {
   'admin.thisWeek': { ru: 'На этой неделе', uk: 'Цього тижня', en: 'This week', pl: 'W tym tygodniu' },
   'admin.thisMonth': { ru: 'В этом месяце', uk: 'У цьому місяці', en: 'This month', pl: 'W tym miesiącu' },
   'admin.paymentsCount': { ru: 'платежей', uk: 'платежів', en: 'payments', pl: 'płatności' },
-
-  // === Dashboard generation page ===
   'dashboard.completed': { ru: 'Завершено', uk: 'Завершено', en: 'Completed', pl: 'Zakończone' },
   'dashboard.processing': { ru: 'В обработке', uk: 'В обробці', en: 'Processing', pl: 'W trakcie' },
   'dashboard.tokensSpent': { ru: 'Потрачено токенов', uk: 'Витрачено токенів', en: 'Tokens spent', pl: 'Wykorzystane tokeny' },

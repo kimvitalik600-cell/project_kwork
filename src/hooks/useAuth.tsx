@@ -23,8 +23,6 @@ interface AuthContextType {
 const AuthContext = createContext<AuthContextType | null>(null)
 const STORAGE_KEY = 'rulwear-auth'
 const USERS_KEY = 'rulwear-users'
-
-// ─── Встроенные демо-аккаунты (всегда доступны, не зависят от localStorage) ───
 const SEED_USERS: Record<string, { password: string; user: AuthUser }> = {
   'admin@rulwear.org': {
     password: 'Admin123!',
@@ -54,8 +52,6 @@ function getStoredUser(): AuthUser | null {
 function getUsers(): Record<string, { password: string; user: AuthUser }> {
   try {
     const s = localStorage.getItem(USERS_KEY)
-    // Объединяем localStorage-пользователей со встроенными seed-аккаунтами
-    // localStorage-записи имеют приоритет (чтобы можно было сменить пароль)
     return { ...SEED_USERS, ...(s ? JSON.parse(s) : {}) }
   } catch { return { ...SEED_USERS } }
 }

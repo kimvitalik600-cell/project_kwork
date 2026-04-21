@@ -50,8 +50,6 @@ export function DashboardUnpackingsPage() {
           </Card>
         ))}
       </div>
-
-      {/* View contents modal */}
       {viewed && (
         <div className="fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4" onClick={() => setViewId(null)}>
           <div className="bg-background rounded-xl max-w-md w-full shadow-2xl" onClick={e => e.stopPropagation()}>
@@ -71,8 +69,6 @@ export function DashboardUnpackingsPage() {
           </div>
         </div>
       )}
-
-      {/* Play unpacking modal */}
       {playing && (
         <div className="fixed inset-0 z-50 bg-black/60 flex items-center justify-center p-4" onClick={() => setPlayId(null)}>
           <div className="bg-background rounded-xl max-w-md w-full shadow-2xl" onClick={e => e.stopPropagation()}>

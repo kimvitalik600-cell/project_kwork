@@ -87,7 +87,7 @@ export function HomePage() {
       service: t('type.service'),
       ai_content: t('type.aiContent'),
     }
-    return <Badge variant="outline">{map[type] || type}</Badge>
+    return <Badge variant="secondary" className="bg-white/15 text-white border-0">{map[type] || type}</Badge>
   }
 
   const serviceHighlights = [
